@@ -24,7 +24,7 @@ This project implements a simple Retrieval Augmented Generation (RAG) system usi
 ```text
 Lab10-RAG-System/
 │
-├── week10_rag_system.ipynb
+├── week10-rag-system.ipynb
 └── README.md
 ```
 
@@ -62,4 +62,5 @@ This project demonstrates how Retrieval Augmented Generation combines document r
 
 ## Author
 MPhil Student  
-Artificial Intelligence – Week 10 Lab
+Course: Artificial Intelligence  
+Lab: Week 10
